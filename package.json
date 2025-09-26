@@ -1,0 +1,17 @@
+{
+  "name": "headquarter",
+  "version": "1.0.0",
+  "description": "Node.js project setup",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"No test specified\" && exit 0"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cloudinary": "^2.7.0",
+    "express": "^5.1.0",
+    "multer": "^2.0.2"
+  }
+}
